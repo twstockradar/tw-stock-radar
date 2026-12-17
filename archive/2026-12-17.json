@@ -28,8 +28,8 @@
 "market_cap": 4687585888.0,
 "status": "NEAR_HIGH",
 "dist": -0.06854462959397012,
-"limit_up": true,
-"limit_up_count": 3,
+"limit_up": false,
+"limit_up_count": 0,
 "group": "",
 "theme": ""
 },
