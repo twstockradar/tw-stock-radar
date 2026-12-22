@@ -44,7 +44,7 @@
 "status": "NEW_HIGH",
 "dist": 0.0,
 "limit_up": true,
-"limit_up_count": 2,
+"limit_up_count": 1,
 "group": "",
 "theme": ""
 },
