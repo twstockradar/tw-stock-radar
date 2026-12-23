@@ -1,6 +1,6 @@
 {
 "date": "2026-12-23",
-"count": 3,
+"count": 4,
 "focus": "",
 "stocks": [
 {
@@ -45,6 +45,21 @@
 "dist": -0.13107344632768358,
 "limit_up": true,
 "limit_up_count": 3,
+"group": "",
+"theme": ""
+},
+{
+"code": "6245",
+"name": "立端",
+"market": "TPEX",
+"close": 155.0,
+"change_pct": -3.125,
+"trade_value": 5103842802.0,
+"market_cap": 22724286965.0,
+"status": "NEAR_HIGH",
+"dist": -0.04761904761904767,
+"limit_up": true,
+"limit_up_count": 1,
 "group": "",
 "theme": ""
 }
