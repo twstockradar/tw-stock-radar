@@ -1,0 +1,56 @@
+{
+"date": "2026-12-23",
+"count": 3,
+"focus": "",
+"stocks": [
+{
+"code": "2330",
+"name": "台積電",
+"market": "TWSE",
+"close": 2065.0,
+"change_pct": -3.7296037296037294,
+"trade_value": 53974987530.0,
+"market_cap": 53550333663050.0,
+"status": "PULLBACK",
+"dist": -0.10810810810810811,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "2395",
+"name": "研華",
+"market": "TWSE",
+"close": 813.0,
+"change_pct": -0.6112469437652812,
+"trade_value": 5349317885.0,
+"market_cap": 709002678195.0,
+"status": "NEW_HIGH",
+"dist": 0.001290322580645098,
+"limit_up": true,
+"limit_up_count": 2,
+"group": "",
+"theme": ""
+},
+{
+"code": "7765",
+"name": "中華資安",
+"market": "TWSE",
+"close": 675.0,
+"change_pct": 9.93485342019544,
+"trade_value": 10100670477.0,
+"market_cap": 27459675000.0,
+"status": "PULLBACK",
+"dist": -0.13107344632768358,
+"limit_up": true,
+"limit_up_count": 3,
+"group": "",
+"theme": ""
+}
+],
+"news": {
+"takeaway": "",
+"items": []
+}
+}
