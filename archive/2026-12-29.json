@@ -28,8 +28,8 @@
 "market_cap": 28761467000.0,
 "status": "PULLBACK",
 "dist": -0.13107344632768358,
-"limit_up": false,
-"limit_up_count": 0,
+"limit_up": true,
+"limit_up_count": 2,
 "group": "",
 "theme": ""
 }
